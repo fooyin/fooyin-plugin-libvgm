@@ -17,7 +17,7 @@ jobs:
     container: ubuntu:24.04
 
     env:
-      FOOYIN_SDK_RELEASE: nightly
+      FOOYIN_SDK_RELEASE: v0.16.0
       FOOYIN_PREFIX: ${{ github.workspace }}/fooyin-install
 
     steps:
@@ -99,7 +99,7 @@ jobs:
     runs-on: windows-latest
 
     env:
-      FOOYIN_SDK_RELEASE: nightly
+      FOOYIN_SDK_RELEASE: v0.16.0
       FOOYIN_PREFIX: ${{ github.workspace }}/fooyin-install
       QT_VERSION: '6.12.0'
       VCPKG_COMMIT: 40f3c709db80acf154ac4b17a1f83c564ebd022e
